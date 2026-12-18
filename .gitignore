@@ -1,0 +1,15 @@
+input/
+references/
+qa/
+web/node_modules/
+*.blend1
+data/camera_views.json
+blender/session-backup.blend
+data/item_views.json
+blender/before-lighting.blend
+qa_tmp/
+web/dist/
+web/shot_tmp*.mjs
+web/diag-tmp.mjs
+__pycache__/
+*.pyc

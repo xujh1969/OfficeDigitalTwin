@@ -1,0 +1,3200 @@
+[
+ {
+  "id": "floor",
+  "name": "拼花地毯",
+  "zone": "建筑",
+  "category": "地面",
+  "material": "rug",
+  "position": [
+   2870.0,
+   -2990.0,
+   -45
+  ],
+  "dimensionsMm": [
+   5740,
+   5980,
+   45
+  ],
+  "rotation": 0,
+  "node": "floor",
+  "viewId": "floor",
+  "description": "灰褐纹理交替铺设，覆盖办公室地面。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "实测约束",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "floor"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "west",
+  "name": "白墙·west",
+  "zone": "建筑",
+  "category": "墙",
+  "material": "wall",
+  "position": [
+   -50,
+   -2471.5,
+   0
+  ],
+  "dimensionsMm": [
+   100,
+   4943,
+   3600
+  ],
+  "rotation": 0,
+  "node": "west",
+  "viewId": "west",
+  "description": "白色墙面围合室内空间。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "west"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "east",
+  "name": "白墙·east",
+  "zone": "建筑",
+  "category": "墙",
+  "material": "wall",
+  "position": [
+   5790,
+   -2471.5,
+   0
+  ],
+  "dimensionsMm": [
+   100,
+   4943,
+   3600
+  ],
+  "rotation": 0,
+  "node": "east",
+  "viewId": "east",
+  "description": "白色墙面围合室内空间。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "east"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "chamfer",
+  "name": "斜角墙·西",
+  "zone": "建筑",
+  "category": "斜墙",
+  "material": "wall",
+  "position": [
+   0,
+   -5980,
+   0
+  ],
+  "dimensionsMm": [
+   1037,
+   1037,
+   3600
+  ],
+  "rotation": 0,
+  "node": "chamfer",
+  "viewId": "chamfer",
+  "description": "靠窗转角为梯形斜切面，空调与冰箱都靠这一面。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "chamfer"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "chamfer2",
+  "name": "斜角墙·东",
+  "zone": "建筑",
+  "category": "斜墙",
+  "material": "wall",
+  "position": [
+   5740,
+   -5980,
+   0
+  ],
+  "dimensionsMm": [
+   1037,
+   1037,
+   3600
+  ],
+  "rotation": 0,
+  "node": "chamfer2",
+  "viewId": "chamfer2",
+  "description": "靠窗东侧转角为对称的梯形斜切面。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "chamfer2"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "col",
+  "name": "转角立柱·西",
+  "zone": "建筑",
+  "category": "立柱",
+  "material": "wall",
+  "position": [
+   150,
+   -5093,
+   0
+  ],
+  "dimensionsMm": [
+   300,
+   300,
+   3600
+  ],
+  "rotation": 0,
+  "node": "col",
+  "viewId": "col",
+  "description": "斜角面与西墙交接处的结构立柱。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "col"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "col2",
+  "name": "转角立柱·东",
+  "zone": "建筑",
+  "category": "立柱",
+  "material": "wall",
+  "position": [
+   5590,
+   -5093,
+   0
+  ],
+  "dimensionsMm": [
+   300,
+   300,
+   3600
+  ],
+  "rotation": 0,
+  "node": "col2",
+  "viewId": "col2",
+  "description": "东侧斜角面与东墙交接处的结构立柱。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "col2"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "roof",
+  "name": "外露顶板",
+  "zone": "建筑",
+  "category": "顶板",
+  "material": "beam",
+  "position": [
+   2870.0,
+   -2990.0,
+   3600
+  ],
+  "dimensionsMm": [
+   5740,
+   5980,
+   100
+  ],
+  "rotation": 0,
+  "node": "roof",
+  "viewId": "roof",
+  "description": "灰色顶面下露出横梁和线管。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "roof"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "window",
+  "name": "分格窗",
+  "zone": "建筑",
+  "category": "窗",
+  "material": "glass",
+  "position": [
+   2870.0,
+   -6010,
+   0
+  ],
+  "dimensionsMm": [
+   3540,
+   60,
+   3600
+  ],
+  "rotation": 0,
+  "node": "window",
+  "viewId": "window",
+  "description": "深色窗框分隔采光面，窗台上沿实测 890 毫米。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "window"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "door",
+  "name": "木门",
+  "zone": "建筑",
+  "category": "门",
+  "material": "oak",
+  "position": [
+   465.0,
+   0,
+   0
+  ],
+  "dimensionsMm": [
+   930,
+   60,
+   2650
+  ],
+  "rotation": 0,
+  "node": "door",
+  "viewId": "door",
+  "description": "木色门扇带横缝和黑把手，供进出。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "实测约束",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "door"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "blind",
+  "name": "百叶隔断",
+  "zone": "建筑",
+  "category": "隔断",
+  "material": "steel",
+  "position": [
+   3335.0,
+   35,
+   0
+  ],
+  "dimensionsMm": [
+   4810,
+   70,
+   2650
+  ],
+  "rotation": 0,
+  "node": "blind",
+  "viewId": "blind",
+  "description": "黑色竖框内有水平百叶，用于遮挡走廊视线。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "blind"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "lintel",
+  "name": "门上梁",
+  "zone": "建筑",
+  "category": "墙",
+  "material": "beam",
+  "position": [
+   2870.0,
+   0,
+   2650
+  ],
+  "dimensionsMm": [
+   5740,
+   150,
+   950
+  ],
+  "rotation": 0,
+  "node": "lintel",
+  "viewId": "lintel",
+  "description": "隔断上方灰梁连接顶面。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "lintel"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "hall",
+  "name": "走廊地砖",
+  "zone": "建筑",
+  "category": "砖",
+  "material": "paper",
+  "position": [
+   2870.0,
+   700,
+   -50
+  ],
+  "dimensionsMm": [
+   5740,
+   1400,
+   50
+  ],
+  "rotation": 0,
+  "node": "hall",
+  "viewId": "hall",
+  "description": "浅色地砖连接门口。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "hall"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "light0",
+  "name": "条灯 1",
+  "zone": "机电",
+  "category": "灯",
+  "material": "light",
+  "position": [
+   1700,
+   -3000,
+   2840
+  ],
+  "dimensionsMm": [
+   140,
+   1460,
+   760
+  ],
+  "rotation": 0,
+  "node": "light0",
+  "viewId": "light0",
+  "description": "细线吊装的长条灯提供照明。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "light0"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "light1",
+  "name": "条灯 2",
+  "zone": "机电",
+  "category": "灯",
+  "material": "light",
+  "position": [
+   4150,
+   -3000,
+   2840
+  ],
+  "dimensionsMm": [
+   140,
+   1460,
+   760
+  ],
+  "rotation": 0,
+  "node": "light1",
+  "viewId": "light1",
+  "description": "细线吊装的长条灯提供照明。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "light1"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "ac",
+  "name": "壁挂空调",
+  "zone": "机电",
+  "category": "空调",
+  "material": "white",
+  "position": [
+   635,
+   -5345,
+   2350
+  ],
+  "dimensionsMm": [
+   960,
+   310,
+   315
+  ],
+  "rotation": 135,
+  "node": "ac",
+  "viewId": "ac",
+  "description": "白色机身下方有送风口。",
+  "shapeSource": "B02/26/140/151，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B02/26/140/151"
+  ],
+  "aliases": [
+   "ac"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "desk",
+  "name": "主办公桌",
+  "zone": "主办公桌",
+  "category": "桌",
+  "material": "wood",
+  "position": [
+   3820,
+   -3690,
+   0
+  ],
+  "dimensionsMm": [
+   1120,
+   2420,
+   885
+  ],
+  "rotation": 0,
+  "node": "desk",
+  "viewId": "desk",
+  "description": "红棕漆面下有挡板和银把手抽屉，供办公。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "实测约束",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "desk"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "return",
+  "name": "侧桌",
+  "zone": "主办公桌",
+  "category": "侧桌",
+  "material": "wood",
+  "position": [
+   4880.0,
+   -2730.0,
+   0
+  ],
+  "dimensionsMm": [
+   1000,
+   500,
+   885
+  ],
+  "rotation": 0,
+  "node": "return",
+  "viewId": "return",
+  "description": "窄台面接主桌形成 L 形工作区。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "return"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "chair",
+  "name": "高背转椅",
+  "zone": "主办公桌",
+  "category": "转椅",
+  "material": "leather",
+  "position": [
+   5030,
+   -3870,
+   0
+  ],
+  "dimensionsMm": [
+   720,
+   710,
+   1300
+  ],
+  "rotation": -90,
+  "node": "chair",
+  "viewId": "chair",
+  "description": "横向分段软包配弧形扶手，面向键盘。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "chair"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "lumbar",
+  "name": "腰靠",
+  "zone": "主办公桌",
+  "category": "垫",
+  "material": "fabric",
+  "position": [
+   5170,
+   -3870,
+   480
+  ],
+  "dimensionsMm": [
+   410,
+   135,
+   325
+  ],
+  "rotation": -90,
+  "node": "lumbar",
+  "viewId": "lumbar",
+  "description": "灰色靠垫支撑腰部。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "lumbar"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "guest0",
+  "name": "访客椅 1",
+  "zone": "主办公桌",
+  "category": "椅子",
+  "material": "seat",
+  "position": [
+   2590,
+   -2600,
+   0
+  ],
+  "dimensionsMm": [
+   614,
+   656,
+   958
+  ],
+  "rotation": -84,
+  "node": "guest0",
+  "viewId": "guest0",
+  "description": "棕色包面搭配连续金属滑橇脚，供访客就座。",
+  "shapeSource": "B61–65、B112–117，靠背向主桌，角度估算",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "guest0"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "guest1",
+  "name": "访客椅 2",
+  "zone": "主办公桌",
+  "category": "椅子",
+  "material": "seat",
+  "position": [
+   2590,
+   -3456,
+   0
+  ],
+  "dimensionsMm": [
+   614,
+   656,
+   958
+  ],
+  "rotation": -102,
+  "node": "guest1",
+  "viewId": "guest1",
+  "description": "棕色包面搭配连续金属滑橇脚，供访客就座。",
+  "shapeSource": "B61–65、B112–117，靠背向主桌，角度估算",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "guest1"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "tower",
+  "name": "电脑机箱",
+  "zone": "主办公桌",
+  "category": "机箱",
+  "material": "black",
+  "position": [
+   4120,
+   -3030,
+   0
+  ],
+  "dimensionsMm": [
+   470,
+   228,
+   520
+  ],
+  "rotation": 0,
+  "node": "tower",
+  "viewId": "tower",
+  "description": "黑机箱正面有三圈紫光风扇。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "tower"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "outlet",
+  "name": "地插",
+  "zone": "主办公桌",
+  "category": "插座",
+  "material": "gold",
+  "position": [
+   4610,
+   -4350,
+   0
+  ],
+  "dimensionsMm": [
+   140,
+   210,
+   12
+  ],
+  "rotation": 0,
+  "node": "outlet",
+  "viewId": "outlet",
+  "description": "金色盖板嵌在地毯中供电。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "outlet"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "mat",
+  "name": "黑桌垫",
+  "zone": "主办公桌",
+  "category": "垫板",
+  "material": "black",
+  "position": [
+   4155,
+   -3690,
+   885
+  ],
+  "dimensionsMm": [
+   430,
+   1010,
+   5
+  ],
+  "rotation": 0,
+  "node": "mat",
+  "viewId": "mat",
+  "description": "深色长垫承托键鼠。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "mat"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "keys",
+  "name": "全尺寸键盘",
+  "zone": "主办公桌",
+  "category": "键盘",
+  "material": "black",
+  "position": [
+   4130,
+   -3690,
+   890
+  ],
+  "dimensionsMm": [
+   175,
+   465,
+   27
+  ],
+  "rotation": 0,
+  "node": "keys",
+  "viewId": "keys",
+  "description": "多排黑键带数字区用于输入。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "keys"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "mouse",
+  "name": "鼠标",
+  "zone": "主办公桌",
+  "category": "鼠标",
+  "material": "black",
+  "position": [
+   4150,
+   -3340,
+   890
+  ],
+  "dimensionsMm": [
+   112,
+   66,
+   41
+  ],
+  "rotation": 0,
+  "node": "mouse",
+  "viewId": "mouse",
+  "description": "圆弧黑壳用于移动指针。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "mouse"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "phone",
+  "name": "手机",
+  "zone": "主办公桌",
+  "category": "手机",
+  "material": "black",
+  "position": [
+   4280,
+   -3970,
+   890
+  ],
+  "dimensionsMm": [
+   151,
+   76,
+   10
+  ],
+  "rotation": 0,
+  "node": "phone",
+  "viewId": "phone",
+  "description": "深色屏幕朝上，接有白色充电线。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "phone"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "phone.cable",
+  "name": "手机充电线",
+  "zone": "主办公桌",
+  "category": "线",
+  "material": "paper",
+  "position": [
+   4280,
+   -3970,
+   890
+  ],
+  "dimensionsMm": [
+   151,
+   76,
+   10
+  ],
+  "rotation": 0,
+  "node": "phone.cable",
+  "viewId": "phone.cable",
+  "description": "白色充电线从手机尾部垂到桌下地插。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "phone",
+   "cable"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "stand",
+  "name": "木质增高架",
+  "zone": "主办公桌",
+  "category": "架",
+  "material": "wood",
+  "position": [
+   3770,
+   -3780,
+   885
+  ],
+  "dimensionsMm": [
+   288,
+   645,
+   128
+  ],
+  "rotation": 0,
+  "node": "stand",
+  "viewId": "stand",
+  "description": "木色横板抬高屏幕，下方可放文件。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "stand"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "monitor.base",
+  "name": "底座显示器",
+  "zone": "主办公桌",
+  "category": "屏",
+  "material": "white",
+  "position": [
+   3770,
+   -3780,
+   1013
+  ],
+  "dimensionsMm": [
+   235,
+   610,
+   470
+  ],
+  "rotation": 0,
+  "node": "monitor.base",
+  "viewId": "monitor.base",
+  "description": "圆脚白背屏朝向转椅，显示办公内容。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "monitor",
+   "base",
+   "显示器",
+   "屏幕"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "monitor.arm",
+  "name": "悬臂显示器",
+  "zone": "主办公桌",
+  "category": "悬臂",
+  "material": "white",
+  "position": [
+   3410,
+   -3710,
+   885
+  ],
+  "dimensionsMm": [
+   120,
+   620,
+   593
+  ],
+  "rotation": 0,
+  "node": "monitor.arm",
+  "viewId": "monitor.arm",
+  "description": "黑色转轴臂支撑朝向访客的白框屏。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "monitor",
+   "arm",
+   "显示器",
+   "屏幕"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "lamp",
+  "name": "弯杆台灯",
+  "zone": "主办公桌",
+  "category": "台灯",
+  "material": "paper",
+  "position": [
+   3840,
+   -4300,
+   885
+  ],
+  "dimensionsMm": [
+   175,
+   175,
+   440
+  ],
+  "rotation": 0,
+  "node": "lamp",
+  "viewId": "lamp",
+  "description": "浅黄色弯颈可向桌面补光。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "lamp"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "mic",
+  "name": "鹅颈麦克风",
+  "zone": "主办公桌",
+  "category": "麦克风",
+  "material": "black",
+  "position": [
+   4090,
+   -3060,
+   885
+  ],
+  "dimensionsMm": [
+   110,
+   110,
+   330
+  ],
+  "rotation": 0,
+  "node": "mic",
+  "viewId": "mic",
+  "description": "细黑杆从圆座伸出用于拾音。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "mic"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "horse",
+  "name": "马形摆件",
+  "zone": "主办公桌",
+  "category": "马",
+  "material": "copper",
+  "position": [
+   3610,
+   -2890,
+   885
+  ],
+  "dimensionsMm": [
+   180,
+   310,
+   380
+  ],
+  "rotation": 0,
+  "node": "horse",
+  "viewId": "horse",
+  "description": "栗色骏马扬蹄，深色鬃尾，脚下饰有卷云和红金纹样。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "horse",
+   "马",
+   "雕塑"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "plant",
+  "name": "桌角盆栽",
+  "zone": "主办公桌",
+  "category": "盆栽",
+  "material": "white",
+  "position": [
+   3410,
+   -2640,
+   885
+  ],
+  "dimensionsMm": [
+   208,
+   208,
+   335
+  ],
+  "rotation": 0,
+  "node": "plant",
+  "viewId": "plant",
+  "description": "白盆中伸出亮绿心形叶片装饰桌角。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "plant"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "plant2",
+  "name": "侧桌绿植",
+  "zone": "主办公桌",
+  "category": "盆栽",
+  "material": "white",
+  "position": [
+   5190,
+   -2660,
+   885
+  ],
+  "dimensionsMm": [
+   225,
+   225,
+   390
+  ],
+  "rotation": 0,
+  "node": "plant2",
+  "viewId": "plant2",
+  "description": "白盆绿叶向收纳盒一侧散开。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "plant2"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "organizer",
+  "name": "收纳盒",
+  "zone": "主办公桌",
+  "category": "盒",
+  "material": "fabric",
+  "position": [
+   5170,
+   -2890,
+   885
+  ],
+  "dimensionsMm": [
+   240,
+   120,
+   102
+  ],
+  "rotation": 0,
+  "node": "organizer",
+  "viewId": "organizer",
+  "description": "浅色盒口收集零散文具。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "organizer"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "pillow",
+  "name": "棕色U形枕",
+  "zone": "主办公桌",
+  "category": "U枕",
+  "material": "tan",
+  "position": [
+   4160,
+   -4470,
+   885
+  ],
+  "dimensionsMm": [
+   315,
+   320,
+   112
+  ],
+  "rotation": 0,
+  "node": "pillow",
+  "viewId": "pillow",
+  "description": "棕色环状软枕用于颈部支撑。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "pillow"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "pad",
+  "name": "浅色软垫",
+  "zone": "主办公桌",
+  "category": "U枕",
+  "material": "paper",
+  "position": [
+   3800,
+   -3180,
+   885
+  ],
+  "dimensionsMm": [
+   245,
+   245,
+   116
+  ],
+  "rotation": 0,
+  "node": "pad",
+  "viewId": "pad",
+  "description": "浅米色厚垫靠近麦克风，可能作支撑。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "pad"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "remote",
+  "name": "遥控器",
+  "zone": "主办公桌",
+  "category": "遥控",
+  "material": "white",
+  "position": [
+   4000,
+   -4240,
+   885
+  ],
+  "dimensionsMm": [
+   180,
+   58,
+   20
+  ],
+  "rotation": 0,
+  "node": "remote",
+  "viewId": "remote",
+  "description": "白壳排列多组按键用于控制设备。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "remote"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "strip",
+  "name": "插排",
+  "zone": "主办公桌",
+  "category": "插座",
+  "material": "white",
+  "position": [
+   4080,
+   -4310,
+   885
+  ],
+  "dimensionsMm": [
+   280,
+   60,
+   31
+  ],
+  "rotation": 0,
+  "node": "strip",
+  "viewId": "strip",
+  "description": "窄长白色多孔电源座。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "strip"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "roller",
+  "name": "颈部按摩器",
+  "zone": "主办公桌",
+  "category": "滚珠",
+  "material": "leaf",
+  "position": [
+   3930,
+   -4780,
+   885
+  ],
+  "dimensionsMm": [
+   301,
+   170,
+   65
+  ],
+  "rotation": 0,
+  "node": "roller",
+  "viewId": "roller",
+  "description": "浅绿色双柄夹着滚珠，疑用于按摩。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "roller"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "tissue",
+  "name": "纸巾盒",
+  "zone": "主办公桌",
+  "category": "盒",
+  "material": "gold",
+  "position": [
+   3980,
+   -3140,
+   885
+  ],
+  "dimensionsMm": [
+   140,
+   196,
+   80
+  ],
+  "rotation": 0,
+  "node": "tissue",
+  "viewId": "tissue",
+  "description": "黄橙色长盒供抽取纸巾。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "tissue"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "bottle",
+  "name": "六神花露水",
+  "zone": "主办公桌",
+  "category": "瓶",
+  "material": "liquor",
+  "position": [
+   3740,
+   -3380,
+   885
+  ],
+  "dimensionsMm": [
+   50,
+   50,
+   211
+  ],
+  "rotation": 0,
+  "node": "bottle",
+  "viewId": "bottle",
+  "description": "蓝绿色细瓶用于盛装液体。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "bottle"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "pack",
+  "name": "蓝色包装",
+  "zone": "主办公桌",
+  "category": "书",
+  "material": "blue",
+  "position": [
+   3780,
+   -4170,
+   885
+  ],
+  "dimensionsMm": [
+   185,
+   110,
+   34
+  ],
+  "rotation": 0,
+  "node": "pack",
+  "viewId": "pack",
+  "description": "蓝白色软包装放在架旁。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "pack"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "papers",
+  "name": "架下文件",
+  "zone": "主办公桌",
+  "category": "书",
+  "material": "paper",
+  "position": [
+   3770,
+   -3830,
+   885
+  ],
+  "dimensionsMm": [
+   240,
+   320,
+   44
+  ],
+  "rotation": 0,
+  "node": "papers",
+  "viewId": "papers",
+  "description": "架下多层纸页暂按一叠收纳。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "papers"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "book1",
+  "name": "深色笔记本",
+  "zone": "主办公桌",
+  "category": "书",
+  "material": "black",
+  "position": [
+   4240,
+   -4712,
+   885
+  ],
+  "dimensionsMm": [
+   198,
+   145,
+   21
+  ],
+  "rotation": 0,
+  "node": "book1",
+  "viewId": "book1",
+  "description": "深色封皮装订记录页。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "book1"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "book2",
+  "name": "浅色册子",
+  "zone": "主办公桌",
+  "category": "书",
+  "material": "paper",
+  "position": [
+   4240,
+   -4712,
+   906
+  ],
+  "dimensionsMm": [
+   180,
+   132,
+   13
+  ],
+  "rotation": 0,
+  "node": "book2",
+  "viewId": "book2",
+  "description": "浅色薄册叠在深色本上。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "book2"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "book3",
+  "name": "金色书册",
+  "zone": "主办公桌",
+  "category": "书",
+  "material": "gold",
+  "position": [
+   3660,
+   -4670,
+   885
+  ],
+  "dimensionsMm": [
+   300,
+   390,
+   31
+  ],
+  "rotation": 0,
+  "node": "book3",
+  "viewId": "book3",
+  "description": "金色大开本平放桌端。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "book3"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "redbook",
+  "name": "红色书本",
+  "zone": "主办公桌",
+  "category": "书",
+  "material": "red",
+  "position": [
+   4920,
+   -2810,
+   885
+  ],
+  "dimensionsMm": [
+   218,
+   152,
+   53
+  ],
+  "rotation": 0,
+  "node": "redbook",
+  "viewId": "redbook",
+  "description": "红封面配厚白色书芯供阅读。",
+  "shapeSource": "A00–30 / B37–64，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "A00–30 / B37–64"
+  ],
+  "aliases": [
+   "redbook"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "sofa1",
+  "name": "墙边长沙发",
+  "zone": "会客区",
+  "category": "沙发",
+  "material": "leather",
+  "position": [
+   448,
+   -2750,
+   0
+  ],
+  "dimensionsMm": [
+   2590,
+   876,
+   890
+  ],
+  "rotation": 90,
+  "node": "sofa1",
+  "viewId": "sofa1",
+  "description": "黑皮三段靠背，两侧宽扶手供休息。",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "sofa1"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "sofa2",
+  "name": "窗下沙发",
+  "zone": "会客区",
+  "category": "沙发",
+  "material": "leather",
+  "position": [
+   2570,
+   -5510,
+   0
+  ],
+  "dimensionsMm": [
+   2150,
+   860,
+   855
+  ],
+  "rotation": 180,
+  "node": "sofa2",
+  "viewId": "sofa2",
+  "description": "黑色双人座沿窗摆放供休息。",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "sofa2"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "ottoman",
+  "name": "脚凳",
+  "zone": "会客区",
+  "category": "凳",
+  "material": "leather",
+  "position": [
+   360,
+   -1110,
+   0
+  ],
+  "dimensionsMm": [
+   650,
+   525,
+   432
+  ],
+  "rotation": 0,
+  "node": "ottoman",
+  "viewId": "ottoman",
+  "description": "方形黑皮矮凳供搁脚。",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "ottoman"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "fridge",
+  "name": "双门冰箱",
+  "zone": "会客区",
+  "category": "冰箱",
+  "material": "steel",
+  "position": [
+   726,
+   -5094,
+   0
+  ],
+  "dimensionsMm": [
+   717,
+   790,
+   1790
+  ],
+  "rotation": 135,
+  "node": "fridge",
+  "viewId": "fridge",
+  "description": "上下分门的银灰色冷藏设备。",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "fridge"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "carton",
+  "name": "纸箱",
+  "zone": "会客区",
+  "category": "纸箱",
+  "material": "kraft",
+  "position": [
+   726,
+   -5094,
+   1790
+  ],
+  "dimensionsMm": [
+   415,
+   352,
+   348
+  ],
+  "rotation": 135,
+  "node": "carton",
+  "viewId": "carton",
+  "description": "冰箱顶牛皮纸箱敞口收纳。",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "carton"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "fan",
+  "name": "落地扇",
+  "zone": "会客区",
+  "category": "风扇",
+  "material": "black",
+  "position": [
+   520,
+   -4380,
+   0
+  ],
+  "dimensionsMm": [
+   490,
+   446,
+   1460
+  ],
+  "rotation": 120,
+  "node": "fan",
+  "viewId": "fan",
+  "description": "圆形防护网罩内有深色扇叶，用于送风。",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "fan"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "bigplant",
+  "name": "落地绿植",
+  "zone": "会客区",
+  "category": "盆栽",
+  "material": "white",
+  "position": [
+   1058,
+   -5626,
+   84
+  ],
+  "dimensionsMm": [
+   470,
+   470,
+   1660
+  ],
+  "rotation": 0,
+  "node": "bigplant",
+  "viewId": "bigplant",
+  "description": "高白花盆上方多束直立绿枝装饰窗角。",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "bigplant"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "brown",
+  "name": "窗边高背椅",
+  "zone": "会客区",
+  "category": "转椅",
+  "material": "seat",
+  "position": [
+   4320,
+   -5490,
+   0
+  ],
+  "dimensionsMm": [
+   730,
+   715,
+   1220
+  ],
+  "rotation": 165,
+  "node": "brown",
+  "viewId": "brown",
+  "description": "棕色高背软座配放射金属脚供休息。",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "brown"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "vase",
+  "name": "花纹容器",
+  "zone": "会客区",
+  "category": "花器",
+  "material": "paper",
+  "position": [
+   4947,
+   -5367,
+   0
+  ],
+  "dimensionsMm": [
+   410,
+   410,
+   763
+  ],
+  "rotation": 0,
+  "node": "vase",
+  "viewId": "vase",
+  "description": "浅色花口器皿置于细金属架上收纳。",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "vase"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "frame0",
+  "name": "相框 1",
+  "zone": "会客区",
+  "category": "相框",
+  "material": "oak",
+  "position": [
+   119,
+   -2110,
+   890
+  ],
+  "dimensionsMm": [
+   270,
+   45,
+   359
+  ],
+  "rotation": 90,
+  "node": "frame0",
+  "viewId": "frame0",
+  "description": "浅木窄边框用于展示照片，画面已替代。",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "frame0"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "frame1",
+  "name": "相框 2",
+  "zone": "会客区",
+  "category": "相框",
+  "material": "oak",
+  "position": [
+   119,
+   -2908,
+   890
+  ],
+  "dimensionsMm": [
+   270,
+   45,
+   359
+  ],
+  "rotation": 90,
+  "node": "frame1",
+  "viewId": "frame1",
+  "description": "浅木窄边框用于展示照片，画面已替代。",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "frame1"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "book",
+  "name": "书刊",
+  "zone": "会客区",
+  "category": "书",
+  "material": "paper",
+  "position": [
+   463,
+   -1548,
+   681
+  ],
+  "dimensionsMm": [
+   295,
+   191,
+   32
+  ],
+  "rotation": 0,
+  "node": "book",
+  "viewId": "book",
+  "description": "扶手上的浅色读物。",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "book"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "bag",
+  "name": "黑色双肩包",
+  "zone": "会客区",
+  "category": "包",
+  "material": "black",
+  "position": [
+   3200,
+   -5415,
+   445
+  ],
+  "dimensionsMm": [
+   305,
+   198,
+   447
+  ],
+  "rotation": 0,
+  "node": "bag",
+  "viewId": "bag",
+  "description": "黑色双肩电脑包靠在窗下沙发上，前袋带折痕，侧袋露出蓝色杯身。",
+  "shapeSource": "B19–21，背面肩带估补",
+  "sizeSource": "估算",
+  "evidence": [
+   "B19",
+   "B20",
+   "B21"
+  ],
+  "aliases": [
+   "bag",
+   "backpack",
+   "电脑包",
+   "双肩电脑包"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "cushion",
+  "name": "白色靠垫",
+  "zone": "会客区",
+  "category": "垫",
+  "material": "white",
+  "position": [
+   2000,
+   -5588,
+   448
+  ],
+  "dimensionsMm": [
+   460,
+   180,
+   405
+  ],
+  "rotation": 180,
+  "node": "cushion",
+  "viewId": "cushion",
+  "description": "白色靠垫倚在窗下沙发靠背上",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "cushion"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "darkpad",
+  "name": "黑色抱枕",
+  "zone": "会客区",
+  "category": "垫",
+  "material": "black",
+  "position": [
+   373,
+   -3575,
+   449
+  ],
+  "dimensionsMm": [
+   540,
+   185,
+   236
+  ],
+  "rotation": 90,
+  "node": "darkpad",
+  "viewId": "darkpad",
+  "description": "黑色长条抱枕倚在长沙发靠背上",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "darkpad"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "shoes",
+  "name": "拖鞋",
+  "zone": "会客区",
+  "category": "鞋",
+  "material": "paper",
+  "position": [
+   852,
+   -2800,
+   0
+  ],
+  "dimensionsMm": [
+   237,
+   245,
+   84
+  ],
+  "rotation": 0,
+  "node": "shoes",
+  "viewId": "shoes",
+  "description": "浅色鞋面成对放在沙发前。",
+  "shapeSource": "B11–37 / B112–136，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B11–37 / B112–136"
+  ],
+  "aliases": [
+   "shoes"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "tea",
+  "name": "低茶几",
+  "zone": "茶具区",
+  "category": "茶几",
+  "material": "wood",
+  "position": [
+   1470,
+   -2880,
+   0
+  ],
+  "dimensionsMm": [
+   684,
+   1460,
+   465
+  ],
+  "rotation": 0,
+  "node": "tea",
+  "viewId": "tea",
+  "description": "红木色低桌下有储物格，承放茶盘。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "tea"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "teabin",
+  "name": "茶叶桶",
+  "zone": "茶具区",
+  "category": "桶",
+  "material": "oak",
+  "position": [
+   1470,
+   -2880,
+   84
+  ],
+  "dimensionsMm": [
+   214,
+   214,
+   264
+  ],
+  "rotation": 0,
+  "node": "teabin",
+  "viewId": "teabin",
+  "description": "放在茶几中段开放格内的圆筒茶叶桶，木色桶身配深色盖与金属箍。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "teabin"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "tray",
+  "name": "木框茶盘",
+  "zone": "茶具区",
+  "category": "茶盘",
+  "material": "teak",
+  "position": [
+   1470,
+   -3090,
+   465
+  ],
+  "dimensionsMm": [
+   460,
+   860,
+   80
+  ],
+  "rotation": 0,
+  "node": "tray",
+  "viewId": "tray",
+  "description": "木框内嵌整块茶石，靠窗一端为烧水区。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "tray"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "water",
+  "name": "蓝色大水桶",
+  "zone": "茶具区",
+  "category": "桶",
+  "material": "blue",
+  "position": [
+   1460,
+   -3830,
+   0
+  ],
+  "dimensionsMm": [
+   327,
+   327,
+   508
+  ],
+  "rotation": 0,
+  "node": "water",
+  "viewId": "water",
+  "description": "蓝色窄颈桶由细管向壶供水。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "water",
+   "水桶",
+   "water bottle"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "bin",
+  "name": "垃圾桶",
+  "zone": "茶具区",
+  "category": "桶",
+  "material": "blue",
+  "position": [
+   1490,
+   -1890,
+   0
+  ],
+  "dimensionsMm": [
+   293,
+   293,
+   330
+  ],
+  "rotation": 0,
+  "node": "bin",
+  "viewId": "bin",
+  "description": "蓝色敞口圆筒用于收集垃圾。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "bin"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "kettle",
+  "name": "金属烧水壶",
+  "zone": "茶具区",
+  "category": "壶",
+  "material": "steel",
+  "position": [
+   1365,
+   -3390,
+   545
+  ],
+  "dimensionsMm": [
+   173,
+   173,
+   206
+  ],
+  "rotation": 0,
+  "node": "kettle",
+  "viewId": "kettle",
+  "description": "弯嘴银壶配黑把手用于烧水。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "kettle"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "faucet",
+  "name": "上水龙头",
+  "zone": "茶具区",
+  "category": "龙头",
+  "material": "steel",
+  "position": [
+   1462,
+   -3492,
+   545
+  ],
+  "dimensionsMm": [
+   54,
+   54,
+   210
+  ],
+  "rotation": 180,
+  "node": "faucet",
+  "viewId": "faucet",
+  "description": "鹅颈不锈钢龙头从石板一角向茶盘内出水。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "faucet"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "cup1",
+  "name": "小茶杯",
+  "zone": "茶具区",
+  "category": "杯",
+  "material": "white",
+  "position": [
+   1500,
+   -2950,
+   545
+  ],
+  "dimensionsMm": [
+   77,
+   77,
+   58
+  ],
+  "rotation": 0,
+  "node": "cup1",
+  "viewId": "cup1",
+  "description": "白色小杯敞口用于品茶。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "cup1"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "cup2",
+  "name": "玻璃杯",
+  "zone": "茶具区",
+  "category": "杯",
+  "material": "glass",
+  "position": [
+   1370,
+   -3010,
+   545
+  ],
+  "dimensionsMm": [
+   73,
+   73,
+   102
+  ],
+  "rotation": 0,
+  "node": "cup2",
+  "viewId": "cup2",
+  "description": "透明直壁杯用于饮水。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "cup2"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "cup3",
+  "name": "青瓷杯",
+  "zone": "茶具区",
+  "category": "杯",
+  "material": "paper",
+  "position": [
+   1420,
+   -2735,
+   545
+  ],
+  "dimensionsMm": [
+   90,
+   90,
+   63
+  ],
+  "rotation": 0,
+  "node": "cup3",
+  "viewId": "cup3",
+  "description": "浅青色矮杯用于盛茶。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "cup3"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "tools",
+  "name": "茶具筒",
+  "zone": "茶具区",
+  "category": "工具",
+  "material": "oak",
+  "position": [
+   1608,
+   -2830,
+   545
+  ],
+  "dimensionsMm": [
+   98,
+   98,
+   237
+  ],
+  "rotation": 0,
+  "node": "tools",
+  "viewId": "tools",
+  "description": "木色圆筒收纳长柄茶具。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "tools"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "tin",
+  "name": "茶叶罐",
+  "zone": "茶具区",
+  "category": "罐",
+  "material": "gold",
+  "position": [
+   1480,
+   -2800,
+   545
+  ],
+  "dimensionsMm": [
+   134,
+   134,
+   152
+  ],
+  "rotation": 0,
+  "node": "tin",
+  "viewId": "tin",
+  "description": "黄色圆罐带盖用于储茶。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "tin"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "box",
+  "name": "绿色纸盒",
+  "zone": "茶具区",
+  "category": "盒",
+  "material": "green",
+  "position": [
+   1265,
+   -2500,
+   465
+  ],
+  "dimensionsMm": [
+   139,
+   139,
+   122
+  ],
+  "rotation": 0,
+  "node": "box",
+  "viewId": "box",
+  "description": "绿色方盒收纳茶桌用品。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "box"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "jar",
+  "name": "深色容器",
+  "zone": "茶具区",
+  "category": "罐",
+  "material": "dark",
+  "position": [
+   1345,
+   -2790,
+   545
+  ],
+  "dimensionsMm": [
+   127,
+   127,
+   151
+  ],
+  "rotation": 0,
+  "node": "jar",
+  "viewId": "jar",
+  "description": "深色圆筒带浅色盖沿用于储物。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "jar"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "coffee",
+  "name": "咖啡机",
+  "zone": "茶具区",
+  "category": "咖啡机",
+  "material": "black",
+  "position": [
+   1640,
+   -2345,
+   465
+  ],
+  "dimensionsMm": [
+   190,
+   260,
+   290
+  ],
+  "rotation": -90,
+  "node": "coffee",
+  "viewId": "coffee",
+  "description": "黑色半自动咖啡机放在茶盘旁的桌面上，粉碗手柄朝沙发后墙。",
+  "shapeSource": "用户提供正面图及 B68–71，尺寸为机身估算，不含外伸手柄和蒸汽管",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "coffee"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "sterilizer",
+  "name": "消毒容器",
+  "zone": "茶具区",
+  "category": "消毒容器",
+  "material": "steel",
+  "position": [
+   1568,
+   -3390,
+   545
+  ],
+  "dimensionsMm": [
+   190,
+   190,
+   70
+  ],
+  "rotation": 0,
+  "node": "sterilizer",
+  "viewId": "sterilizer",
+  "description": "扁平不锈钢圆筒配透明盖和提手，用于消毒茶具。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "sterilizer"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "small",
+  "name": "小瓶装容器",
+  "zone": "茶具区",
+  "category": "瓶",
+  "material": "red",
+  "position": [
+   1645,
+   -2745,
+   545
+  ],
+  "dimensionsMm": [
+   44,
+   44,
+   109
+  ],
+  "rotation": 0,
+  "node": "small",
+  "viewId": "small",
+  "description": "红盖小瓶用于保存液体。",
+  "shapeSource": "B66–72 / B114，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B66–72 / B114"
+  ],
+  "aliases": [
+   "small"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "board",
+  "name": "移动白板",
+  "zone": "储物角",
+  "category": "白板",
+  "material": "white",
+  "position": [
+   2090,
+   -365,
+   0
+  ],
+  "dimensionsMm": [
+   1410,
+   534,
+   1960
+  ],
+  "rotation": 180,
+  "node": "board",
+  "viewId": "board",
+  "description": "白色书写面由黑色脚轮支架支撑。",
+  "shapeSource": "B75–110，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B75–110"
+  ],
+  "aliases": [
+   "board"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "bike",
+  "name": "运动自行车",
+  "zone": "储物角",
+  "category": "车",
+  "material": "black",
+  "position": [
+   3770,
+   -354,
+   0
+  ],
+  "dimensionsMm": [
+   1740,
+   515,
+   1090
+  ],
+  "rotation": 0,
+  "node": "bike",
+  "viewId": "bike",
+  "description": "黑色三角车架配辐条轮，用于骑行。",
+  "shapeSource": "B75–110，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B75–110"
+  ],
+  "aliases": [
+   "bike",
+   "bicycle"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "helmet",
+  "name": "骑行头盔 1",
+  "zone": "储物角",
+  "category": "头盔",
+  "material": "white",
+  "position": [
+   4200,
+   -549,
+   900
+  ],
+  "dimensionsMm": [
+   276,
+   224,
+   214
+  ],
+  "rotation": -20,
+  "node": "helmet",
+  "viewId": "helmet",
+  "description": "灰白外壳带红色饰条和透气槽，挂在车把上",
+  "shapeSource": "B75–110，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B75–110"
+  ],
+  "aliases": [
+   "helmet"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "helmet2",
+  "name": "骑行头盔 2",
+  "zone": "储物角",
+  "category": "头盔",
+  "material": "white",
+  "position": [
+   4215,
+   -319,
+   890
+  ],
+  "dimensionsMm": [
+   276,
+   224,
+   214
+  ],
+  "rotation": 15,
+  "node": "helmet2",
+  "viewId": "helmet2",
+  "description": "灰白外壳带蓝色饰条和透气槽，挂在车把上。",
+  "shapeSource": "B75–110，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B75–110"
+  ],
+  "aliases": [
+   "helmet2"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "saddlebag",
+  "name": "车座下包",
+  "zone": "储物角",
+  "category": "包",
+  "material": "black",
+  "position": [
+   3350,
+   -355,
+   786
+  ],
+  "dimensionsMm": [
+   208,
+   121,
+   111
+  ],
+  "rotation": 0,
+  "node": "saddlebag",
+  "viewId": "saddlebag",
+  "description": "黑色小包固定在鞍座下收纳工具。",
+  "shapeSource": "B75–110，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B75–110"
+  ],
+  "aliases": [
+   "saddlebag"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "pump",
+  "name": "立式打气筒",
+  "zone": "储物角",
+  "category": "打气筒",
+  "material": "black",
+  "position": [
+   3130,
+   -600,
+   0
+  ],
+  "dimensionsMm": [
+   220,
+   140,
+   690
+  ],
+  "rotation": 15,
+  "node": "pump",
+  "viewId": "pump",
+  "description": "落地式手动打气筒立在自行车后轮旁，黑色筒身配T形把手和弧形软管。",
+  "shapeSource": "B75–110，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B75–110"
+  ],
+  "aliases": [
+   "pump"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "cabinet",
+  "name": "四门高柜",
+  "zone": "储物角",
+  "category": "柜",
+  "material": "dark",
+  "position": [
+   5450,
+   -623,
+   0
+  ],
+  "dimensionsMm": [
+   1190,
+   560,
+   2390
+  ],
+  "rotation": -90,
+  "node": "cabinet",
+  "viewId": "cabinet",
+  "description": "深木色上下对开门配银色把手用于储物。",
+  "shapeSource": "B75–110，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B75–110"
+  ],
+  "aliases": [
+   "cabinet"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "low",
+  "name": "保险柜",
+  "zone": "储物角",
+  "category": "矮柜",
+  "material": "dark",
+  "position": [
+   5480,
+   -1525,
+   0
+  ],
+  "dimensionsMm": [
+   550,
+   490,
+   965
+  ],
+  "rotation": -90,
+  "node": "low",
+  "viewId": "low",
+  "description": "深木色保险柜带金色面板，用于保管物品，位于四门柜和球包之间。",
+  "shapeSource": "B75–110，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B75–110"
+  ],
+  "aliases": [
+   "low"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "files",
+  "name": "柜顶文件",
+  "zone": "储物角",
+  "category": "书",
+  "material": "paper",
+  "position": [
+   5400,
+   -1525,
+   965
+  ],
+  "dimensionsMm": [
+   280,
+   351,
+   34
+  ],
+  "rotation": 0,
+  "node": "files",
+  "viewId": "files",
+  "description": "白色纸页在柜顶成叠收纳。",
+  "shapeSource": "B75–110，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B75–110"
+  ],
+  "aliases": [
+   "files"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "staple",
+  "name": "订书机",
+  "zone": "储物角",
+  "category": "订书机",
+  "material": "black",
+  "position": [
+   5380,
+   -1495,
+   999
+  ],
+  "dimensionsMm": [
+   162,
+   58,
+   86
+  ],
+  "rotation": 0,
+  "node": "staple",
+  "viewId": "staple",
+  "description": "黑白压柄用于装订。",
+  "shapeSource": "B75–110，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B75–110"
+  ],
+  "aliases": [
+   "staple"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "golf",
+  "name": "高尔夫球包",
+  "zone": "储物角",
+  "category": "球包",
+  "material": "fabric",
+  "position": [
+   5450,
+   -2025,
+   0
+  ],
+  "dimensionsMm": [
+   365,
+   395,
+   1325
+  ],
+  "rotation": 0,
+  "node": "golf",
+  "viewId": "golf",
+  "description": "灰红色球包靠墙立在保险柜与侧桌之间，旁边是黑色长筒，用于收纳球杆。",
+  "shapeSource": "B75–110，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B75–110"
+  ],
+  "aliases": [
+   "golf"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "tube",
+  "name": "黑色长筒",
+  "zone": "储物角",
+  "category": "筒",
+  "material": "black",
+  "position": [
+   5460,
+   -2340,
+   0
+  ],
+  "dimensionsMm": [
+   145,
+   145,
+   1290
+  ],
+  "rotation": 0,
+  "node": "tube",
+  "viewId": "tube",
+  "description": "黑色细长筒带端盖用于收纳长件。",
+  "shapeSource": "B75–110，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B75–110"
+  ],
+  "aliases": [
+   "tube"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "mesh",
+  "name": "灰色网椅",
+  "zone": "储物角",
+  "category": "转椅",
+  "material": "fabric",
+  "position": [
+   4660,
+   -1490,
+   0
+  ],
+  "dimensionsMm": [
+   564,
+   578,
+   979
+  ],
+  "rotation": 180,
+  "node": "mesh",
+  "viewId": "mesh",
+  "description": "浅框配灰网靠背及脚轮供办公。",
+  "shapeSource": "B75–110，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B75–110"
+  ],
+  "aliases": [
+   "mesh"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "meter1",
+  "name": "小数显器 1",
+  "zone": "主办公桌",
+  "category": "数显",
+  "material": "white",
+  "position": [
+   3970,
+   -4600,
+   885
+  ],
+  "dimensionsMm": [
+   78,
+   64,
+   22
+  ],
+  "rotation": 0,
+  "node": "meter1",
+  "viewId": "meter1",
+  "description": "方形浅壳嵌有深色数显窗，具体读数用途待核。",
+  "shapeSource": "B34 / A23–28，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B34 / A23–28"
+  ],
+  "aliases": [
+   "meter1"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "meter2",
+  "name": "小数显器 2",
+  "zone": "主办公桌",
+  "category": "数显",
+  "material": "white",
+  "position": [
+   4225,
+   -4851,
+   888
+  ],
+  "dimensionsMm": [
+   87,
+   67,
+   23
+  ],
+  "rotation": 0,
+  "node": "meter2",
+  "viewId": "meter2",
+  "description": "浅色便携显示件用于查看读数，测量类型待核。",
+  "shapeSource": "B34 / A23–28，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B34 / A23–28"
+  ],
+  "aliases": [
+   "meter2"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "clip",
+  "name": "蓝色长尾夹",
+  "zone": "主办公桌",
+  "category": "夹",
+  "material": "blue",
+  "position": [
+   4320,
+   -4742,
+   919
+  ],
+  "dimensionsMm": [
+   25,
+   38,
+   24
+  ],
+  "rotation": 0,
+  "node": "clip",
+  "viewId": "clip",
+  "description": "蓝色夹体配银色线柄，固定书页。",
+  "shapeSource": "B34 / A23–28，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B34 / A23–28"
+  ],
+  "aliases": [
+   "clip"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "leaflet",
+  "name": "架上纸页",
+  "zone": "主办公桌",
+  "category": "书",
+  "material": "paper",
+  "position": [
+   3800,
+   -4030,
+   1013
+  ],
+  "dimensionsMm": [
+   171,
+   136,
+   6
+  ],
+  "rotation": 0,
+  "node": "leaflet",
+  "viewId": "leaflet",
+  "description": "白色薄页放在增高架边缘，供查阅。",
+  "shapeSource": "B34 / A23–28，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B34 / A23–28"
+  ],
+  "aliases": [
+   "leaflet"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "card",
+  "name": "小卡片",
+  "zone": "主办公桌",
+  "category": "书",
+  "material": "blue",
+  "position": [
+   3824,
+   -3818,
+   1035
+  ],
+  "dimensionsMm": [
+   68,
+   51,
+   2
+  ],
+  "rotation": 0,
+  "node": "card",
+  "viewId": "card",
+  "description": "蓝白小卡放在圆形底座上用于标记。",
+  "shapeSource": "B34 / A23–28，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B34 / A23–28"
+  ],
+  "aliases": [
+   "card"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "loose",
+  "name": "桌端单页",
+  "zone": "主办公桌",
+  "category": "书",
+  "material": "white",
+  "position": [
+   4185,
+   -4845,
+   885
+  ],
+  "dimensionsMm": [
+   174,
+   86,
+   3
+  ],
+  "rotation": 0,
+  "node": "loose",
+  "viewId": "loose",
+  "description": "桌端白色散页用于记录。",
+  "shapeSource": "B34 / A23–28，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B34 / A23–28"
+  ],
+  "aliases": [
+   "loose"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "cord",
+  "name": "地面线缆",
+  "zone": "主办公桌",
+  "category": "线",
+  "material": "white",
+  "position": [
+   3312,
+   -3690,
+   0
+  ],
+  "dimensionsMm": [
+   100,
+   760,
+   10
+  ],
+  "rotation": 0,
+  "node": "cord",
+  "viewId": "cord",
+  "description": "白色线缆沿桌前挡板下方弯曲走线，连接端被遮挡。",
+  "shapeSource": "B34 / A23–28，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B34 / A23–28"
+  ],
+  "aliases": [
+   "cord"
+  ],
+  "support": "地面"
+ },
+ {
+  "id": "tea.remote",
+  "name": "茶桌遥控器",
+  "zone": "茶具区",
+  "category": "遥控",
+  "material": "white",
+  "position": [
+   1640,
+   -2345,
+   755
+  ],
+  "dimensionsMm": [
+   163,
+   61,
+   23
+  ],
+  "rotation": 0,
+  "node": "tea.remote",
+  "viewId": "tea.remote",
+  "description": "白色长条按键面板横置在咖啡机顶部，用于控制设备。",
+  "shapeSource": "B68/71，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B68/71"
+  ],
+  "aliases": [
+   "tea",
+   "remote"
+  ],
+  "support": "按世界标高定位"
+ },
+ {
+  "id": "plantbase",
+  "name": "花盆底托",
+  "zone": "会客区",
+  "category": "底托",
+  "material": "dark",
+  "position": [
+   1058,
+   -5626,
+   0
+  ],
+  "dimensionsMm": [
+   489,
+   489,
+   84
+  ],
+  "rotation": 0,
+  "node": "plantbase",
+  "viewId": "plantbase",
+  "description": "深色圆托带小脚轮，承放高花盆。",
+  "shapeSource": "B16/18，背面遮挡按同类补全",
+  "sizeSource": "估算",
+  "evidence": [
+   "B16/18"
+  ],
+  "aliases": [
+   "plantbase"
+  ],
+  "support": "地面"
+ }
+]

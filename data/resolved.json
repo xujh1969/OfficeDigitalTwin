@@ -1,0 +1,44 @@
+{
+ "original": {
+  "unit": "mm",
+  "source": "用户实测及确认，顶板底标高为估算",
+  "roomSides": [
+   5740,
+   5980
+  ],
+  "roomAlongGlass": 5740,
+  "roomPerpendicular": 5980,
+  "slabHeight": 3600,
+  "deskLength": 2420,
+  "deskDepth": 1120,
+  "deskHeight": 885,
+  "returnLength": 2120,
+  "returnDepth": null,
+  "returnIncludesDeskDepth": true,
+  "sillHeight": 890,
+  "doorHeight": 2650,
+  "doorWidth": 930,
+  "doorMeasurementType": null,
+  "notes": [
+   "沿玻璃隔断的房间全长为 5740。",
+   "885 暂按主桌与侧桌共用桌面高度。",
+   "侧桌总进深 2120 已含主桌进深 1120，外伸 1000。returnDepth 表示侧桌横向宽度。",
+   "门的测量端点待核。null 表示未知，禁止当作零。"
+  ],
+  "slabHeightEstimated": true,
+  "slabHeightRange": [
+   3550,
+   3650
+  ],
+  "doorTopToSlabEstimateRange": [
+   900,
+   1000
+  ],
+  "returnExtension": 1000
+ },
+ "returnWidth": 500,
+ "basis": "B46 接缝与椅面宽度近似，门按洞口暂定",
+ "leaf": 870,
+ "frame": 30,
+ "opening": 930
+}

@@ -1,0 +1,16 @@
+Car models in this folder come from Mint (https://mint.gg) and are released under CC0 1.0
+(public domain, no attribution required, commercial use allowed).
+
+Source pages and the local optimised copies:
+  sedan-white.glb     <- https://mint.gg/free-3d-models/realistic-modern-car
+  sedan-silver.glb    <- https://mint.gg/free-3d-models/silver-sedan-car
+  sedan-red.glb       <- https://mint.gg/free-3d-models/red-sedan-car
+  sedan-burgundy.glb  <- https://mint.gg/free-3d-models/burgundy-sedan-car
+  sedan-green.glb     <- https://mint.gg/free-3d-models/green-sedan-car
+  suv-white.glb       <- https://mint.gg/free-3d-models/white-electric-suv
+  suv-gray.glb        <- https://mint.gg/free-3d-models/gray-crossover-suv
+  suv-blue.glb        <- https://mint.gg/free-3d-models/blue-suv
+  suv-black.glb       <- https://mint.gg/free-3d-models/black-suv
+  hatch-teal.glb      <- https://mint.gg/free-3d-models/teal-compact-hatchback
+
+Local changes: converted to glTF-binary with 1024 px WebP textures (original GLBs were ~2 MB each).
